@@ -1,0 +1,190 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Dil Bloom | Our Classes</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- NAVIGATION BAR -->
+    <header>
+
+        <nav class="navbar">
+
+            <div class="logo">
+                <img src="./images/logo.jpg.jpg" alt="Dil Bloom Logo">
+                <span>DILBLOOM</span>
+            </div>
+
+            <div class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="index.html#shop">Shop</a>
+                <a href="about.html">About</a>
+                <a href="contact.html">Contact</a>
+            </div>
+
+        </nav>
+
+    </header>
+
+
+    <!-- CLASSES SECTION -->
+    <section class="classes">
+
+        <p class="small-title">START YOUR CREATIVE JOURNEY</p>
+
+        <h2>Our Embroidery Classes</h2>
+
+        <p class="class-intro">
+            Learn beautiful embroidery techniques
+            from the comfort of your home.
+        </p>
+
+        <div class="class-container">
+
+            <div class="class-card">
+                <h3>🌸 Basic Embroidery</h3>
+                <p>
+                    Learn the basic tools, threads
+                    and embroidery techniques.
+                </p>
+            </div>
+
+            <div class="class-card">
+                <h3>🪡 Basic Stitches</h3>
+                <p>
+                    Practice different stitches
+                    step by step.
+                </p>
+            </div>
+
+            <div class="class-card">
+                <h3>🌷 Floral Embroidery</h3>
+                <p>
+                    Create beautiful floral
+                    embroidery designs.
+                </p>
+            </div>
+
+        </div>
+
+
+        <!-- BASIC DETAILS -->
+        <div class="basic-details-box">
+
+            <div class="basic-details-heading"
+                 onclick="showBasicDetails()">
+
+                <h3>🌷 Basic Details</h3>
+                <span>＋</span>
+
+            </div>
+
+            <div id="basic-details-content" style="display: none;">
+
+                <p><strong>Course:</strong> Beginner Embroidery</p>
+                <p><strong>Class Type:</strong> Online</p>
+                <p><strong>Platform:</strong> Zoom</p>
+                <p><strong>Level:</strong> Beginner</p>
+                <p><strong>Experience:</strong> Not required</p>
+
+            </div>
+
+        </div>
+
+
+        <!-- COURSE DETAILS -->
+        <div class="course-details-button">
+
+            <button onclick="showCourseDetails()">
+                Explore Course Details
+            </button>
+
+        </div>
+
+        <div id="course-details" style="display: none;">
+
+            <h2>Beginner Embroidery Course 🌷</h2>
+
+            <div class="course-card">
+                <h3>🧵 What You Will Learn</h3>
+                <p>
+                    Learn basic embroidery stitches and create
+                    beautiful handmade designs.
+                </p>
+            </div>
+
+            <div class="course-card">
+                <h3>🌸 Materials Needed</h3>
+                <p>
+                    Embroidery hoop, embroidery needles,
+                    threads and fabric.
+                </p>
+            </div>
+
+            <div class="course-card">
+                <h3>💻 Online Classes</h3>
+                <p>
+                    All classes are conducted online through Zoom.
+                </p>
+            </div>
+
+            <div class="course-card">
+                <h3>📅 Course Level</h3>
+                <p>
+                    Beginner level – No previous experience needed.
+                </p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer>
+        <p>© 2026 Dil Bloom. Handmade with Love 🌷</p>
+    </footer>
+
+
+    <!-- JAVASCRIPT -->
+    <script>
+
+        function showBasicDetails() {
+
+            const details = document.getElementById(
+                "basic-details-content"
+            );
+
+            if (details.style.display === "none") {
+                details.style.display = "block";
+            } else {
+                details.style.display = "none";
+            }
+
+        }
+
+
+        function showCourseDetails() {
+
+            const details = document.getElementById("course-details");
+
+            if (details.style.display === "none") {
+                details.style.display = "block";
+            } else {
+                details.style.display = "none";
+            }
+
+        }
+
+    </script>
+
+</body>
+</html>
